@@ -26,16 +26,15 @@ Comparison of specific catalytic activity \(K\) across alloy compositions agains
 
 
 1. Clone the repository and install dependencies:bash
-git clone https://github.com/your-username/your-repo-name.git
-cd your-repo-name
+git clone https://github.com/VarvaraKlein/Synergistic_Effect_Bimetallic_Nanoparticles/blob/main/Synergistic_Effect_Au_Ag.ipynb
 pip install -r requirements.txt
 Используйте код с осторожностью.
-2. Configure parameters in the script:
+3. Configure parameters in the script:
 Set the path to your Excel dataset and select the output language ('en', 'ru', or 'es'):python
 INPUT_FILE = 'data/AuAg_CO_oxidation_benchmark.xlsx'
 LANG = 'en'
 Используйте код с осторожностью.
-3. Run the analysis:
+4. Run the analysis:
 Execute the notebook or script to generate statistical summaries and high-resolution figures in the results/ directory.
 
 # Data Source & Attribution
